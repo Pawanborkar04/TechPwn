@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#09090b" />
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#27272a" strokeWidth="2" />
+  <circle cx="32" cy="32" r="21" stroke="#38bdf8" strokeOpacity="0.28" strokeWidth="1.25" strokeDasharray="4 3" />
+  <text
+    x="50%"
+    y="53%"
+    dominantBaseline="middle"
+    textAnchor="middle"
+    fill="#f4f4f5"
+    fontFamily="ui-monospace, SFMono-Regular, Menlo, monospace"
+    fontSize="22"
+    fontWeight="700"
+    letterSpacing="1"
+  >
+    PB
+  </text>
+</svg>
