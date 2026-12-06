@@ -40,7 +40,7 @@ export interface ArchitectureLayer {
  * Google Drive PDF ("Anyone with the link" -> Viewer):
  * https://drive.google.com/file/d/<FILE_ID>/view?usp=sharing
  */
-export const GOOGLE_DRIVE_RESUME_FILE_ID: string = "YOUR_GOOGLE_DRIVE_FILE_ID";
+export const GOOGLE_DRIVE_RESUME_FILE_ID: string = "1oIOJzBR7MJVNRWPx72wpAVoz9MWQvhXF";
 
 export const PORTFOLIO_DATA = {
   name: "Pavan Borkar",
