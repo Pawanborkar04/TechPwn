@@ -35,6 +35,8 @@ export interface ArchitectureLayer {
   examples: string[];
 }
 
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 export const PORTFOLIO_DATA = {
   name: "Pavan Borkar",
   initials: "PB",
@@ -43,7 +45,7 @@ export const PORTFOLIO_DATA = {
   location: "Maharashtra, India",
   email: "pavanborkar04@gmail.com",
   phone: "+91-9518525381",
-  resumeFilePath: "/resume/Pavan_Borkar_Resume.pdf",
+  resumeFilePath: `${BASE_PATH}/resume/Pavan_Borkar_Resume.pdf`,
   heroIntro:
     "Computer Science graduate focused on building reliable backend services, clean REST APIs, and structured full-stack web applications with Java, Spring Boot, React, and relational databases.",
   aboutParagraphs: [
