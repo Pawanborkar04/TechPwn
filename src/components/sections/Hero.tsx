@@ -6,11 +6,10 @@ import { PORTFOLIO_DATA } from "@/data/portfolio";
 import { Button } from "@/components/ui/Button";
 
 interface HeroProps {
-  onDownloadResume: () => void;
   onOpenResumePreview: () => void;
 }
 
-export function Hero({ onDownloadResume, onOpenResumePreview }: HeroProps) {
+export function Hero({ onOpenResumePreview }: HeroProps) {
   return (
     <section
       id="hero"
@@ -72,9 +71,11 @@ export function Hero({ onDownloadResume, onOpenResumePreview }: HeroProps) {
           </Button>
 
           <Button
+            href={PORTFOLIO_DATA.resumeDownloadUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             variant="outline"
             size="lg"
-            onClick={onDownloadResume}
             aria-label="Download Resume"
             className="rounded-full px-6"
           >

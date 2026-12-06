@@ -7,7 +7,6 @@ import { Button } from "@/components/ui/Button";
 
 interface NavbarProps {
   onOpenResumePreview: () => void;
-  onDownloadResume: () => void;
 }
 
 const NAV_ITEMS = [
@@ -18,10 +17,7 @@ const NAV_ITEMS = [
   { label: "Contact", href: "#contact" },
 ];
 
-export function Navbar({
-  onOpenResumePreview,
-  onDownloadResume,
-}: NavbarProps) {
+export function Navbar({ onOpenResumePreview }: NavbarProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
@@ -60,9 +56,11 @@ export function Navbar({
         {/* Desktop Resume CTA */}
         <div className="hidden items-center lg:flex">
           <Button
+            href={PORTFOLIO_DATA.resumeDownloadUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             variant="outline"
             size="sm"
-            onClick={onDownloadResume}
             aria-label="Download Resume"
             className="rounded-full px-4"
           >
@@ -116,13 +114,13 @@ export function Navbar({
               <span>Preview Resume</span>
             </Button>
             <Button
+              href={PORTFOLIO_DATA.resumeDownloadUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               variant="primary"
               size="sm"
               className="flex-1 rounded-full"
-              onClick={() => {
-                setMobileOpen(false);
-                onDownloadResume();
-              }}
+              onClick={() => setMobileOpen(false)}
             >
               <Download className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Download Resume</span>

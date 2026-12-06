@@ -1,7 +1,6 @@
 "use client";
 
 import { useCallback, useState } from "react";
-import { PORTFOLIO_DATA } from "@/data/portfolio";
 import { ThreeEarthBackground } from "@/components/background/ThreeEarthBackground";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -23,41 +22,15 @@ export function PortfolioShell() {
     setResumeModalOpen(true);
   }, []);
 
-  const handleDownloadResume = useCallback(async () => {
-    try {
-      const response = await fetch(PORTFOLIO_DATA.resumeFilePath, {
-        method: "HEAD",
-      });
-      if (response.ok) {
-        const anchor = document.createElement("a");
-        anchor.href = PORTFOLIO_DATA.resumeFilePath;
-        anchor.download = "Pavan_Borkar_Resume.pdf";
-        document.body.appendChild(anchor);
-        anchor.click();
-        document.body.removeChild(anchor);
-        return;
-      }
-    } catch {
-      // Fall back to resume preview modal with upload instructions
-    }
-    setResumeModalOpen(true);
-  }, []);
-
   return (
     <div className="relative min-h-screen">
       <ThreeEarthBackground />
 
       <div className="relative z-10 flex min-h-screen flex-col">
-        <Navbar
-          onOpenResumePreview={handleOpenResumePreview}
-          onDownloadResume={handleDownloadResume}
-        />
+        <Navbar onOpenResumePreview={handleOpenResumePreview} />
 
         <main id="main-content" className="flex-1">
-          <Hero
-            onDownloadResume={handleDownloadResume}
-            onOpenResumePreview={handleOpenResumePreview}
-          />
+          <Hero onOpenResumePreview={handleOpenResumePreview} />
           <About />
           <Skills />
           <Projects />

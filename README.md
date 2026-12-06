@@ -41,17 +41,16 @@ src/
 └── lib/
     └── utils.ts
 public/
-└── resume/
-    └── Pavan_Borkar_Resume.pdf   <-- Place your actual resume PDF here
+└── .nojekyll
 ```
 
-## Resume PDF Setup
+## Resume PDF Setup (Google Drive)
 
-No synthetic/placeholder PDF is generated. To activate direct PDF download and embedded PDF preview:
+All **Download Resume** links and the **Resume Preview** modal use a centralized Google Drive direct download URL configured in `src/data/portfolio.ts`:
 
-1. Place your resume PDF file at:
-   `public/resume/Pavan_Borkar_Resume.pdf`
-2. Clicking **Download Resume** in the navbar or hero will then directly download `Pavan_Borkar_Resume.pdf`, and **Preview Resume** will render the embedded PDF alongside your verified summary.
+1. Upload your resume PDF (e.g. `Pavan Borkar 1-11-26.pdf`) to Google Drive and set its sharing access to **Anyone with the link → Viewer**.
+2. Copy the File ID from the share URL (`https://drive.google.com/file/d/<FILE_ID>/view?usp=sharing`).
+3. Replace `YOUR_GOOGLE_DRIVE_FILE_ID` in `src/data/portfolio.ts` (`GOOGLE_DRIVE_RESUME_FILE_ID`) with that `<FILE_ID>`.
 
 ## Local Development
 

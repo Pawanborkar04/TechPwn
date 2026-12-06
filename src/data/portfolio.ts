@@ -35,7 +35,12 @@ export interface ArchitectureLayer {
   examples: string[];
 }
 
-const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+/**
+ * Replace YOUR_GOOGLE_DRIVE_FILE_ID with the File ID from your publicly shared
+ * Google Drive PDF ("Anyone with the link" -> Viewer):
+ * https://drive.google.com/file/d/<FILE_ID>/view?usp=sharing
+ */
+export const GOOGLE_DRIVE_RESUME_FILE_ID: string = "YOUR_GOOGLE_DRIVE_FILE_ID";
 
 export const PORTFOLIO_DATA = {
   name: "Pavan Borkar",
@@ -45,7 +50,8 @@ export const PORTFOLIO_DATA = {
   location: "Maharashtra, India",
   email: "pavanborkar04@gmail.com",
   phone: "+91-9518525381",
-  resumeFilePath: `${BASE_PATH}/resume/Pavan_Borkar_Resume.pdf`,
+  resumeDownloadUrl: `https://drive.google.com/uc?export=download&id=${GOOGLE_DRIVE_RESUME_FILE_ID}`,
+  resumePreviewUrl: `https://drive.google.com/file/d/${GOOGLE_DRIVE_RESUME_FILE_ID}/preview`,
   heroIntro:
     "Computer Science graduate focused on building reliable backend services, clean REST APIs, and structured full-stack web applications with Java, Spring Boot, React, and relational databases.",
   aboutParagraphs: [

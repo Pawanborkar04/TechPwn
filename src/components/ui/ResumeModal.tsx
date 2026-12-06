@@ -1,14 +1,11 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
+import { Download, ExternalLink, FileText, X } from "lucide-react";
 import {
-  AlertCircle,
-  Download,
-  ExternalLink,
-  FileText,
-  X,
-} from "lucide-react";
-import { PORTFOLIO_DATA } from "@/data/portfolio";
+  GOOGLE_DRIVE_RESUME_FILE_ID,
+  PORTFOLIO_DATA,
+} from "@/data/portfolio";
 import { SKILL_CATEGORIES } from "@/data/skills";
 import { Button } from "@/components/ui/Button";
 
@@ -17,28 +14,13 @@ interface ResumeModalProps {
   onClose: () => void;
 }
 
-type PdfAvailability = "checking" | "available" | "missing";
-
 export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
-  const [pdfStatus, setPdfStatus] = useState<PdfAvailability>("checking");
+  const hasConfiguredDriveId =
+    GOOGLE_DRIVE_RESUME_FILE_ID !== "YOUR_GOOGLE_DRIVE_FILE_ID" &&
+    GOOGLE_DRIVE_RESUME_FILE_ID.trim().length > 0;
 
   useEffect(() => {
     if (!isOpen) return;
-
-    let cancelled = false;
-    setPdfStatus("checking");
-
-    fetch(PORTFOLIO_DATA.resumeFilePath, { method: "HEAD" })
-      .then((res) => {
-        if (!cancelled) {
-          setPdfStatus(res.ok ? "available" : "missing");
-        }
-      })
-      .catch(() => {
-        if (!cancelled) {
-          setPdfStatus("missing");
-        }
-      });
 
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
@@ -48,7 +30,6 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
     window.addEventListener("keydown", handleKeyDown);
 
     return () => {
-      cancelled = true;
       window.removeEventListener("keydown", handleKeyDown);
     };
   }, [isOpen, onClose]);
@@ -87,17 +68,16 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
           </div>
 
           <div className="flex items-center gap-2">
-            {pdfStatus === "available" ? (
-              <Button
-                href={PORTFOLIO_DATA.resumeFilePath}
-                download="Pavan_Borkar_Resume.pdf"
-                variant="primary"
-                size="sm"
-              >
-                <Download className="h-3.5 w-3.5" aria-hidden="true" />
-                <span>Download PDF</span>
-              </Button>
-            ) : null}
+            <Button
+              href={PORTFOLIO_DATA.resumeDownloadUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              variant="primary"
+              size="sm"
+            >
+              <Download className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>Download PDF</span>
+            </Button>
             <button
               type="button"
               onClick={onClose}
@@ -110,62 +90,31 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
         </div>
 
         {/* Body */}
-        <div className="overflow-y-auto p-5 sm:p-6 space-y-5">
-          {pdfStatus === "checking" ? (
-            <div className="rounded-xl border border-white/10 bg-zinc-900/60 p-4 font-mono text-xs text-zinc-400">
-              Checking for uploaded PDF at {PORTFOLIO_DATA.resumeFilePath}...
-            </div>
-          ) : null}
-
-          {pdfStatus === "available" ? (
+        <div className="space-y-5 overflow-y-auto p-5 sm:p-6">
+          {hasConfiguredDriveId ? (
             <div className="space-y-3">
-              <div className="flex items-center justify-between rounded-xl border border-emerald-400/20 bg-emerald-500/10 px-4 py-2.5 text-xs text-emerald-200">
-                <span>PDF resume is available for direct download and preview.</span>
+              <div className="flex items-center justify-between rounded-xl border border-white/10 bg-zinc-900/60 px-4 py-2.5 text-xs text-zinc-300">
+                <span>Live Google Drive PDF preview</span>
                 <a
-                  href={PORTFOLIO_DATA.resumeFilePath}
+                  href={PORTFOLIO_DATA.resumeDownloadUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 font-medium underline underline-offset-4 hover:text-white"
+                  className="inline-flex items-center gap-1 font-medium text-sky-300 underline underline-offset-4 hover:text-sky-200"
                 >
-                  <span>Open in New Tab</span>
+                  <span>Download Direct PDF</span>
                   <ExternalLink className="h-3 w-3" aria-hidden="true" />
                 </a>
               </div>
               <iframe
-                src={PORTFOLIO_DATA.resumeFilePath}
+                src={PORTFOLIO_DATA.resumePreviewUrl}
                 title="Pavan Borkar Resume PDF Preview"
                 className="h-[52vh] w-full rounded-xl border border-white/10 bg-zinc-950"
               />
             </div>
           ) : null}
 
-          {pdfStatus === "missing" ? (
-            <div className="rounded-xl border border-amber-400/25 bg-amber-500/10 p-4 text-xs leading-relaxed text-amber-100">
-              <div className="flex items-start gap-2.5">
-                <AlertCircle
-                  className="mt-0.5 h-4 w-4 shrink-0 text-amber-300"
-                  aria-hidden="true"
-                />
-                <div className="space-y-1">
-                  <p className="font-medium text-amber-200">
-                    Original PDF file not yet uploaded to{" "}
-                    <code className="rounded bg-black/30 px-1.5 py-0.5 font-mono">
-                      public/resume/Pavan_Borkar_Resume.pdf
-                    </code>
-                  </p>
-                  <p className="text-amber-100/80">
-                    To avoid generating a placeholder or synthetic PDF download,
-                    direct PDF download activates automatically once your actual
-                    resume PDF is placed at that path. Below is the verified
-                    summary from your portfolio profile.
-                  </p>
-                </div>
-              </div>
-            </div>
-          ) : null}
-
           {/* Verified Profile Summary */}
-          <div className="rounded-xl border border-white/10 bg-zinc-950/70 p-5 space-y-4">
+          <div className="space-y-4 rounded-xl border border-white/10 bg-zinc-950/70 p-5">
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3">
               <div>
                 <h4 className="text-base font-semibold text-zinc-100">
