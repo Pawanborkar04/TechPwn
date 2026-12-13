@@ -5,15 +5,12 @@
 
 ---
 
-## Who I Am
-
 I am **Pavan Borkar**, a Computer Science graduate (**BCS, Devgiri College, Chhatrapati Sambhajinagar, 2023–2026 | CGPA: 7.9**) from Maharashtra, India. I enjoy turning real-world requirements into clean, reliable, and maintainable software.
 
 I approach engineering with curiosity, discipline, and a focus on strong fundamentals—writing readable code, understanding how systems fit together end to end, and continuously improving through hands-on projects and algorithmic practice.
 
 ---
-
-## What I Do
+Exprience
 
 I build backend-driven and full-stack web applications with a focus on structured architecture, clean REST APIs, and dependable database integration:
 
@@ -55,13 +52,3 @@ Great software is built by people who communicate clearly and work well together
 - **Calm & Respectful Interaction:** Dealing with feedback, disagreements, and deadlines patiently and professionally, keeping conversations solution-focused rather than ego-driven.
 - **Adaptability & Quick Learning:** Staying open to new tools, team workflows, and perspectives, and asking clear questions whenever something needs clarification.
 
----
-
-## Connect With Me
-
-- **Portfolio:** [pawanborkar04.github.io/TechPwn](https://pawanborkar04.github.io/TechPwn/)
-- **GitHub:** [github.com/Pawanborkar04](https://github.com/Pawanborkar04)
-- **LinkedIn:** [linkedin.com/in/pawan-borkar-2906a0310](https://www.linkedin.com/in/pawan-borkar-2906a0310)
-- **HackerRank:** [hackerrank.com/profile/pavanborkar04](https://www.hackerrank.com/profile/pavanborkar04)
-- **Email:** [pavanborkar04@gmail.com](mailto:pavanborkar04@gmail.com)
-- **Phone:** +91-9518525381
