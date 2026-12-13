@@ -1,89 +1,67 @@
-# Pavan Borkar — Software Engineer Portfolio
+# Hi, I'm Pavan Borkar 👋
 
-Personal developer portfolio for **Pavan Borkar** (Java Full Stack Developer), built with **Next.js 15 (App Router)**, **React 19**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, **Lucide React**, and a **Three.js** rotating Earth background with circular orbital motion.
+**Java Full Stack Developer · Computer Science Graduate · Backend & Web Application Builder**  
+📍 Maharashtra, India | 🌐 [Live Portfolio](https://pawanborkar04.github.io/TechPwn/) | 📄 [Download Resume](https://drive.google.com/uc?export=download&id=1qXZIMTwF5RPzeOkZfqwPTO7Kg8Ct0-qa)
 
-## Architecture & Directory Structure
+---
 
-```text
-src/
-├── app/
-│   ├── globals.css
-│   ├── icon.svg
-│   ├── layout.tsx
-│   └── page.tsx
-├── components/
-│   ├── background/
-│   │   └── ThreeEarthBackground.tsx
-│   ├── layout/
-│   │   ├── Footer.tsx
-│   │   └── Navbar.tsx
-│   ├── sections/
-│   │   ├── About.tsx
-│   │   ├── Architecture.tsx
-│   │   ├── Certifications.tsx
-│   │   ├── Contact.tsx
-│   │   ├── Education.tsx
-│   │   ├── Hero.tsx
-│   │   ├── Projects.tsx
-│   │   └── Skills.tsx
-│   ├── ui/
-│   │   ├── BackToTop.tsx
-│   │   ├── Button.tsx
-│   │   ├── ProjectCard.tsx
-│   │   ├── ResumeModal.tsx
-│   │   ├── SectionHeading.tsx
-│   │   └── SkillBadge.tsx
-│   └── PortfolioShell.tsx
-├── data/
-│   ├── portfolio.ts
-│   ├── projects.ts
-│   └── skills.ts
-└── lib/
-    └── utils.ts
-public/
-└── .nojekyll
-```
+## Who I Am
 
-## Resume PDF Setup (Google Drive)
+I am **Pavan Borkar**, a Computer Science graduate (**BCS, Devgiri College, Chhatrapati Sambhajinagar, 2023–2026 | CGPA: 7.9**) from Maharashtra, India. I enjoy turning real-world requirements into clean, reliable, and maintainable software.
 
-All **Download Resume** links and the **Resume Preview** modal use a centralized Google Drive direct download URL configured in `src/data/portfolio.ts`:
+I approach engineering with curiosity, discipline, and a focus on strong fundamentals—writing readable code, understanding how systems fit together end to end, and continuously improving through hands-on projects and algorithmic practice.
 
-1. Upload your resume PDF (e.g. `Pavan Borkar 1-11-26.pdf`) to Google Drive and set its sharing access to **Anyone with the link → Viewer**.
-2. Copy the File ID from the share URL (`https://drive.google.com/file/d/<FILE_ID>/view?usp=sharing`).
-3. Replace `YOUR_GOOGLE_DRIVE_FILE_ID` in `src/data/portfolio.ts` (`GOOGLE_DRIVE_RESUME_FILE_ID`) with that `<FILE_ID>`.
+---
 
-## Local Development
+## What I Do
 
-```bash
-# 1. Install dependencies
-npm install
+I build backend-driven and full-stack web applications with a focus on structured architecture, clean REST APIs, and dependable database integration:
 
-# 2. Start development server
-npm run dev
-```
+- **Backend Development:** Designing server-side logic, RESTful APIs, and modular services using **Core Java, Spring Framework, Spring Boot, Microservices**, and **Python Flask**.
+- **Full-Stack Web Applications:** Connecting backend services to responsive, user-friendly interfaces using **React, JavaScript, HTML5, and CSS3**.
+- **Database Design & Data Handling:** Modeling relational schemas and writing structured queries using **MySQL, PostgreSQL, Oracle SQL, and PL/SQL**.
+- **Featured Project — [PhishGuard (Phishing Detection System)](https://github.com/Pawanborkar04/Phishing-Detection-System):** Built a web-based phishing detection application using **Python, Flask, HTML5, CSS3, JavaScript, and MySQL** to analyze suspicious URLs/content, manage scan history, generate security reports, and support threat tracking.
 
-Open `http://localhost:3000` in your browser.
+---
 
-## Verification & Production Build
+## Technical Skills
 
-```bash
-# TypeScript check
-npm run typecheck
+- **Programming Languages:** Java, JavaScript, Python
+- **Backend & Frameworks:** Core Java, Spring Framework, Spring Boot, Microservices, Flask, REST API Development
+- **Frontend:** React, HTML5, CSS3, JavaScript
+- **Databases:** MySQL, PostgreSQL, Oracle SQL, PL/SQL
+- **Core Computer Science:** Object-Oriented Programming (OOP), Data Structures & Algorithms (DSA), Java Collections Framework, Multithreading, Exception Handling, Java 8 Features
+- **Developer Tools:** Git, GitHub, IntelliJ IDEA, Eclipse, Postman
 
-# ESLint check
-npm run lint
+---
 
-# Production build
-npm run build
+## Problem-Solving Skills
 
-# Serve production build locally
-npm run start
-```
+- **5-Star Java Rating on [HackerRank](https://www.hackerrank.com/profile/pavanborkar04):** Consistently solved Java and algorithmic challenges strengthening core logic, data structures, and edge-case thinking.
+- **Structured Analytical Approach:** Breaking complex problems into small, testable components—identifying root causes systematically, validating inputs and error boundaries, and verifying API behavior with tools like Postman.
+- **Verified Continuous Learning:**
+  - [Full Stack Developer Certificate — GeeksforGeeks](https://media.geeksforgeeks.org/courses/certificates/3c112a08ab955e61c3f02fc86c92b40e.pdf)
+  - [Java Developer Certificate — GeeksforGeeks](https://media.geeksforgeeks.org/courses/certificates/eecf4ff05380e24b79ebe2a0930fc86d.pdf)
 
-## Deployment on Vercel
+---
 
-1. Push this repository to GitHub (`Pawanborkar04`).
-2. Go to [vercel.com/new](https://vercel.com/new) and import the repository.
-3. Keep the default **Next.js** framework preset (`npm run build` / `.next`).
-4. No environment variables are required for this portfolio.
-5. Click **Deploy**.
+## Communication & How I Interact With People
+
+Great software is built by people who communicate clearly and work well together. Alongside technical execution, I focus on:
+
+- **Clear & Thoughtful Communication:** Explaining technical ideas, trade-offs, and progress in plain, structured language so both engineers and non-technical teammates stay aligned.
+- **Active Listening & Empathy:** Taking time to genuinely understand another person's perspective, requirement, or blocker before jumping to conclusions.
+- **Teamwork & Collaboration:** Contributing reliably in group settings—sharing context early, reviewing ideas constructively, and supporting teammates when challenges come up.
+- **Calm & Respectful Interaction:** Dealing with feedback, disagreements, and deadlines patiently and professionally, keeping conversations solution-focused rather than ego-driven.
+- **Adaptability & Quick Learning:** Staying open to new tools, team workflows, and perspectives, and asking clear questions whenever something needs clarification.
+
+---
+
+## Connect With Me
+
+- **Portfolio:** [pawanborkar04.github.io/TechPwn](https://pawanborkar04.github.io/TechPwn/)
+- **GitHub:** [github.com/Pawanborkar04](https://github.com/Pawanborkar04)
+- **LinkedIn:** [linkedin.com/in/pawan-borkar-2906a0310](https://www.linkedin.com/in/pawan-borkar-2906a0310)
+- **HackerRank:** [hackerrank.com/profile/pavanborkar04](https://www.hackerrank.com/profile/pavanborkar04)
+- **Email:** [pavanborkar04@gmail.com](mailto:pavanborkar04@gmail.com)
+- **Phone:** +91-9518525381
