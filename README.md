@@ -40,15 +40,4 @@ I build backend-driven and full-stack web applications with a focus on structure
   - [Full Stack Developer Certificate — GeeksforGeeks](https://media.geeksforgeeks.org/courses/certificates/3c112a08ab955e61c3f02fc86c92b40e.pdf)
   - [Java Developer Certificate — GeeksforGeeks](https://media.geeksforgeeks.org/courses/certificates/eecf4ff05380e24b79ebe2a0930fc86d.pdf)
 
----
-
-## Communication & How I Interact With People
-
-Great software is built by people who communicate clearly and work well together. Alongside technical execution, I focus on:
-
-- **Clear & Thoughtful Communication:** Explaining technical ideas, trade-offs, and progress in plain, structured language so both engineers and non-technical teammates stay aligned.
-- **Active Listening & Empathy:** Taking time to genuinely understand another person's perspective, requirement, or blocker before jumping to conclusions.
-- **Teamwork & Collaboration:** Contributing reliably in group settings—sharing context early, reviewing ideas constructively, and supporting teammates when challenges come up.
-- **Calm & Respectful Interaction:** Dealing with feedback, disagreements, and deadlines patiently and professionally, keeping conversations solution-focused rather than ego-driven.
-- **Adaptability & Quick Learning:** Staying open to new tools, team workflows, and perspectives, and asking clear questions whenever something needs clarification.
 
